@@ -16,9 +16,9 @@ I work across industries, with deep hands on experience in automotive sales, aft
 
 ## Portfolio at a glance
 
-| 10 projects | 8 industries and functions | Every figure checked |
+| 12 projects | 10 industries and functions | Every figure checked |
 |:---:|:---:|:---:|
-| Retail, automotive, banking, healthcare, HR, food service, sales and gaming | Power Query, star schema models, DAX, SQL and Python | Each headline number is recalculated in Python and matched to SQL before it reaches a report |
+| Retail, automotive, banking, healthcare, HR, food service, sales, gaming, manufacturing and stock markets | Power Query, star schema models, DAX, SQL and Python | Each headline number is recalculated in Python and matched to SQL before it reaches a report |
 
 ## How I build every project
 
@@ -37,6 +37,20 @@ flowchart LR
 ## Featured projects
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Xharity/S-P-Stock-Prices"><img src="https://raw.githubusercontent.com/Xharity/S-P-Stock-Prices/main/images/report_page1.png" alt="S&P 500 Stock Prices report"></a>
+<h3><a href="https://github.com/Xharity/S-P-Stock-Prices">S&P 500 Stock Prices</a></h3>
+497,472 daily prices for 505 companies over four years. Which stocks gained and lost the most, how often investors lost money along the way, and how trading behaved when the market fell.<br/><br/>
+<b>Power BI · DAX · SQL · Python</b>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Xharity/Manufacturing-Line-Productivity"><img src="https://raw.githubusercontent.com/Xharity/Manufacturing-Line-Productivity/main/images/report_page1.png" alt="Manufacturing Line Productivity report"></a>
+<h3><a href="https://github.com/Xharity/Manufacturing-Line-Productivity">Manufacturing Line Productivity</a></h3>
+38 batches on a soft drink bottling line and 1,388 minutes of downtime. Which causes cost the most time, how much came from operator error, and which operators and products ran best.<br/><br/>
+<b>Power BI · DAX · SQL · Python</b>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Xharity/HR-EMPLOYEE-SURVEY"><img src="https://raw.githubusercontent.com/Xharity/HR-EMPLOYEE-SURVEY/main/images/report_page1.png" alt="HR Employee Survey report"></a>
