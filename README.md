@@ -16,9 +16,9 @@ I work across industries, with deep hands on experience in automotive sales, aft
 
 ## Portfolio at a glance
 
-| 12 projects | 10 industries and functions | Every figure checked |
+| 13 projects | 11 industries and functions | Every figure checked |
 |:---:|:---:|:---:|
-| Retail, automotive, banking, healthcare, HR, food service, sales, gaming, manufacturing and stock markets | Power Query, star schema models, DAX, SQL and Python | Each headline number is recalculated in Python and matched to SQL before it reaches a report |
+| Retail, automotive, banking, healthcare, HR, food service, sales, gaming, manufacturing, stock markets and climate | Power Query, star schema models, DAX, SQL and Python | Each headline number is recalculated in Python and matched to SQL before it reaches a report |
 
 ## How I build every project
 
@@ -39,67 +39,75 @@ flowchart LR
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/Xharity/CO2-Emission"><img src="https://raw.githubusercontent.com/Xharity/CO2-Emission/main/images/report_page1.png" alt="CO2 Emissions report"></a>
+<h3><a href="https://github.com/Xharity/CO2-Emission">CO2 Emissions</a></h3>
+50,598 yearly records for 232 countries from 1750 to 2021. Who emits the most each year and over time, how emissions per person differ by income, and which economies grew while cutting CO2.<br/><br/>
+<b>Power BI · DAX · SQL · Python</b>
+</td>
+<td width="50%" valign="top">
 <a href="https://github.com/Xharity/S-P-Stock-Prices"><img src="https://raw.githubusercontent.com/Xharity/S-P-Stock-Prices/main/images/report_page1.png" alt="S&P 500 Stock Prices report"></a>
 <h3><a href="https://github.com/Xharity/S-P-Stock-Prices">S&P 500 Stock Prices</a></h3>
 497,472 daily prices for 505 companies over four years. Which stocks gained and lost the most, how often investors lost money along the way, and how trading behaved when the market fell.<br/><br/>
 <b>Power BI · DAX · SQL · Python</b>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Xharity/Manufacturing-Line-Productivity"><img src="https://raw.githubusercontent.com/Xharity/Manufacturing-Line-Productivity/main/images/report_page1.png" alt="Manufacturing Line Productivity report"></a>
 <h3><a href="https://github.com/Xharity/Manufacturing-Line-Productivity">Manufacturing Line Productivity</a></h3>
 38 batches on a soft drink bottling line and 1,388 minutes of downtime. Which causes cost the most time, how much came from operator error, and which operators and products ran best.<br/><br/>
 <b>Power BI · DAX · SQL · Python</b>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Xharity/HR-EMPLOYEE-SURVEY"><img src="https://raw.githubusercontent.com/Xharity/HR-EMPLOYEE-SURVEY/main/images/report_page1.png" alt="HR Employee Survey report"></a>
 <h3><a href="https://github.com/Xharity/HR-EMPLOYEE-SURVEY">HR Employee Survey</a></h3>
 14,575 answers from an estimated 1,462 county government staff in 21 departments. Which parts of work scored highest and lowest, which departments and roles differed most, and where HR should act first.<br/><br/>
 <b>Power BI · DAX · SQL · Python</b>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Xharity/Global-Electronics-Retailer"><img src="https://raw.githubusercontent.com/Xharity/Global-Electronics-Retailer/main/images/report_page1.png" alt="Global Electronics Retailer report"></a>
 <h3><a href="https://github.com/Xharity/Global-Electronics-Retailer">Global Electronics Retailer</a></h3>
 $55.8m in revenue from 62,884 order lines across 8 countries and an online store. When and how far sales fell, which markets and products carried the revenue, and where recovery should start.<br/><br/>
 <b>Power BI · DAX · SQL · Python</b>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Xharity/Customer-complaint-Service-Analytics"><img src="https://raw.githubusercontent.com/Xharity/Customer-complaint-Service-Analytics/main/images/brief_page1.png" alt="Customer Complaints brief"></a>
 <h3><a href="https://github.com/Xharity/Customer-complaint-Service-Analytics">Customer Complaints Service Analytics</a></h3>
 62,516 complaints filed against a US retail bank with the CFPB. Where complaints come from, what they cost the bank, and what to fix first.<br/><br/>
 <b>Power BI · DAX · SQL · Python</b>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Xharity/HOSPITAL-WAITLIST"><img src="https://raw.githubusercontent.com/Xharity/HOSPITAL-WAITLIST/main/images/brief_page1.png" alt="Hospital Waiting List brief"></a>
 <h3><a href="https://github.com/Xharity/HOSPITAL-WAITLIST">Hospital Waiting List</a></h3>
 Waiting at two levels: 453,119 national waiting list records and 29,998 outpatient clinic visits. Who waits longest, by specialty, case type and age, and where clinic time is lost.<br/><br/>
 <b>Power BI · DAX · SQL · Python</b>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Xharity/Automotive-Sales-Dashboard-"><img src="https://raw.githubusercontent.com/Xharity/Automotive-Sales-Dashboard-/main/images/brief_page1.png" alt="Automotive Sales brief"></a>
 <h3><a href="https://github.com/Xharity/Automotive-Sales-Dashboard-">Automotive Sales, Nigeria</a></h3>
 ₦334.95bn in vehicle sales over six years: 12,925 cars, 10 brands, 5 cities and 5 dealers. Why revenue fell for two years and where it comes from.<br/><br/>
 <b>Power BI · DAX · SQL · Python</b>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Xharity/MASSACHUSETS-HOSPITAL-DATA"><img src="https://raw.githubusercontent.com/Xharity/MASSACHUSETS-HOSPITAL-DATA/main/images/brief_page1.png" alt="Massachusetts General Hospital brief"></a>
 <h3><a href="https://github.com/Xharity/MASSACHUSETS-HOSPITAL-DATA">Massachusetts General Hospital</a></h3>
 27,891 encounters for 974 patients and $101.5m in claim costs over eleven years. Who keeps coming back to hospital, and who pays for the care.<br/><br/>
 <b>Power BI · DAX · SQL · Python</b>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Xharity/Pizza-Sales-Report"><img src="https://raw.githubusercontent.com/Xharity/Pizza-Sales-Report/main/images/brief_page1.png" alt="Pizza Sales brief"></a>
 <h3><a href="https://github.com/Xharity/Pizza-Sales-Report">Pizza Sales</a></h3>
 21,350 orders worth $817,860 in one year. What sells and when, which categories and sizes earn the revenue, and the best and worst sellers.<br/><br/>
 <b>Power BI · DAX · SQL · Python</b>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Xharity/Restaurant-Sales-Analysis"><img src="https://raw.githubusercontent.com/Xharity/Restaurant-Sales-Analysis/main/images/brief_page1.png" alt="Restaurant Menu and Sales brief"></a>
 <h3><a href="https://github.com/Xharity/Restaurant-Sales-Analysis">Restaurant Menu and Sales</a></h3>
