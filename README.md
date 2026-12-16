@@ -38,6 +38,14 @@ flowchart LR
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/Xharity/Space-Missions"><img src="https://raw.githubusercontent.com/Xharity/Space-Missions/main/images/space_missions_playback.gif" alt="Space Missions report playing from 1957 to 2022"></a>
+<h3><a href="https://github.com/Xharity/Space-Missions">Space Missions</a></h3>
+4,629 orbital launch attempts by 62 organisations from 1957 to 2022. An animated Power BI report that plays launch history year by year: where the world launches from, how reliable launches have become and what a launch costs.<br/><br/>
+<b>Power BI · DAX · Play Axis · SQL · Python</b>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Xharity/CO2-Emission"><img src="https://raw.githubusercontent.com/Xharity/CO2-Emission/main/images/report_page1.png" alt="CO2 Emissions report"></a>
 <h3><a href="https://github.com/Xharity/CO2-Emission">CO2 Emissions</a></h3>
