@@ -16,9 +16,9 @@ I work across industries, with deep hands on experience in automotive sales, aft
 
 ## Portfolio at a glance
 
-| 13 projects | 11 industries and functions | Every figure checked |
+| 14 projects | 12 industries and functions | Every figure checked |
 |:---:|:---:|:---:|
-| Retail, automotive, banking, healthcare, HR, food service, sales, gaming, manufacturing, stock markets and climate | Power Query, star schema models, DAX, SQL and Python | Each headline number is recalculated in Python and matched to SQL before it reaches a report |
+| Retail, automotive, banking, healthcare, HR, food service, sales, gaming, sport, manufacturing, stock markets and climate | Power Query, star schema models, DAX, SQL and Python | Each headline number is recalculated in Python and matched to SQL before it reaches a report |
 
 ## How I build every project
 
@@ -37,6 +37,14 @@ flowchart LR
 ## Featured projects
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/Xharity/Fifa-World-Cup"><img src="https://raw.githubusercontent.com/Xharity/Fifa-World-Cup/main/images/world_cup_playback.gif" alt="FIFA World Cup report playing from 1930 to 2018"></a>
+<h3><a href="https://github.com/Xharity/Fifa-World-Cup">FIFA World Cup</a></h3>
+Every World Cup from 1930 to 2018: 21 tournaments, 900 matches and 2,548 goals, with 17,769 international matches since 1872, the Qatar 2022 squads and the tournament's sponsors. An animated Power BI report that plays each World Cup in turn: who wins, how matches are won, how much home advantage helps and how the game spread beyond Europe and South America.<br/><br/>
+<b>Power BI · DAX · Play Axis · SQL · Python</b>
+</td>
+</tr>
 <tr>
 <td colspan="2" valign="top">
 <a href="https://github.com/Xharity/Space-Missions"><img src="https://raw.githubusercontent.com/Xharity/Space-Missions/main/images/space_missions_playback.gif" alt="Space Missions report playing from 1957 to 2022"></a>
