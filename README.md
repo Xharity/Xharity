@@ -75,10 +75,10 @@ Every World Cup from 1930 to 2018: 21 tournaments, 900 matches and 2,548 goals, 
 <b>Power BI · DAX · SQL · Python</b>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Xharity/HR-EMPLOYEE-SURVEY"><img src="https://raw.githubusercontent.com/Xharity/HR-EMPLOYEE-SURVEY/main/images/report_page1.png" alt="HR Employee Survey report"></a>
-<h3><a href="https://github.com/Xharity/HR-EMPLOYEE-SURVEY">HR Employee Survey</a></h3>
-14,575 answers from an estimated 1,462 county government staff in 21 departments. Which parts of work scored highest and lowest, which departments and roles differed most, and where HR should act first.<br/><br/>
-<b>Power BI · DAX · SQL · Python</b>
+<a href="https://github.com/Xharity/World-Economic-Overview"><img src="https://raw.githubusercontent.com/Xharity/World-Economic-Overview/main/images/01_overview.png" alt="World Economic Overview report"></a>
+<h3><a href="https://github.com/Xharity/World-Economic-Overview">World Economic Overview</a></h3>
+World Bank indicators for 211 countries from 1960 to 2018 and UNDP human development data to 2021. Where world output moved, how wide the income and health gaps still are, who is online, how development fell after 2020 and how women fare against men.<br/><br/>
+<b>Power BI · DAX · Power Query · Python</b>
 </td>
 </tr>
 <tr>
@@ -131,10 +131,10 @@ Waiting at two levels: 453,119 national waiting list records and 29,998 outpatie
 <b>Power BI · DAX · SQL · Python</b>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Xharity/World-Economic-Overview"><img src="https://raw.githubusercontent.com/Xharity/World-Economic-Overview/main/images/01_overview.png" alt="World Economic Overview report"></a>
-<h3><a href="https://github.com/Xharity/World-Economic-Overview">World Economic Overview</a></h3>
-World Bank indicators for 211 countries from 1960 to 2018 and UNDP human development data to 2021. Where world output moved, how wide the income and health gaps still are, who is online, how development fell after 2020 and how women fare against men.<br/><br/>
-<b>Power BI · DAX · Power Query · Python</b>
+<a href="https://github.com/Xharity/HR-EMPLOYEE-SURVEY"><img src="https://raw.githubusercontent.com/Xharity/HR-EMPLOYEE-SURVEY/main/images/report_page1.png" alt="HR Employee Survey report"></a>
+<h3><a href="https://github.com/Xharity/HR-EMPLOYEE-SURVEY">HR Employee Survey</a></h3>
+14,575 answers from an estimated 1,462 county government staff in 21 departments. Which parts of work scored highest and lowest, which departments and roles differed most, and where HR should act first.<br/><br/>
+<b>Power BI · DAX · SQL · Python</b>
 </td>
 </tr>
 </table>
