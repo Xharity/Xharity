@@ -97,9 +97,9 @@ $55.8m in revenue from 62,884 order lines across 8 countries and an online store
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Xharity/HOSPITAL-WAITLIST"><img src="https://raw.githubusercontent.com/Xharity/HOSPITAL-WAITLIST/main/images/brief_page1.png" alt="Hospital Waiting List brief"></a>
-<h3><a href="https://github.com/Xharity/HOSPITAL-WAITLIST">Hospital Waiting List</a></h3>
-Waiting at two levels: 453,119 national waiting list records and 29,998 outpatient clinic visits. Who waits longest, by specialty, case type and age, and where clinic time is lost.<br/><br/>
+<a href="https://github.com/Xharity/HR-EMPLOYEE-SURVEY"><img src="https://raw.githubusercontent.com/Xharity/HR-EMPLOYEE-SURVEY/main/images/report_page1.png" alt="HR Employee Survey report"></a>
+<h3><a href="https://github.com/Xharity/HR-EMPLOYEE-SURVEY">HR Employee Survey</a></h3>
+14,575 answers from an estimated 1,462 county government staff in 21 departments. Which parts of work scored highest and lowest, which departments and roles differed most, and where HR should act first.<br/><br/>
 <b>Power BI · DAX · SQL · Python</b>
 </td>
 <td width="50%" valign="top">
@@ -131,9 +131,9 @@ Waiting at two levels: 453,119 national waiting list records and 29,998 outpatie
 <b>Power BI · DAX · SQL · Python</b>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Xharity/HR-EMPLOYEE-SURVEY"><img src="https://raw.githubusercontent.com/Xharity/HR-EMPLOYEE-SURVEY/main/images/report_page1.png" alt="HR Employee Survey report"></a>
-<h3><a href="https://github.com/Xharity/HR-EMPLOYEE-SURVEY">HR Employee Survey</a></h3>
-14,575 answers from an estimated 1,462 county government staff in 21 departments. Which parts of work scored highest and lowest, which departments and roles differed most, and where HR should act first.<br/><br/>
+<a href="https://github.com/Xharity/HOSPITAL-WAITLIST"><img src="https://raw.githubusercontent.com/Xharity/HOSPITAL-WAITLIST/main/images/brief_page1.png" alt="Hospital Waiting List brief"></a>
+<h3><a href="https://github.com/Xharity/HOSPITAL-WAITLIST">Hospital Waiting List</a></h3>
+Waiting at two levels: 453,119 national waiting list records and 29,998 outpatient clinic visits. Who waits longest, by specialty, case type and age, and where clinic time is lost.<br/><br/>
 <b>Power BI · DAX · SQL · Python</b>
 </td>
 </tr>
