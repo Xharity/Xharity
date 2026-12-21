@@ -16,9 +16,9 @@ I work across industries, with deep hands on experience in automotive sales, aft
 
 ## Portfolio at a glance
 
-| 14 projects | 12 industries and functions | Every figure checked |
+| 15 projects | 13 industries and functions | Every figure checked |
 |:---:|:---:|:---:|
-| Retail, automotive, banking, healthcare, HR, food service, sales, gaming, sport, manufacturing, stock markets and climate | Power Query, star schema models, DAX, SQL and Python | Each headline number is recalculated in Python and matched to SQL before it reaches a report |
+| Retail, automotive, banking, healthcare, HR, food service, sales, gaming, sport, manufacturing, stock markets, climate and global economics | Power Query, star schema models, DAX, SQL and Python | Each headline number is recalculated in Python and matched to SQL before it reaches a report |
 
 ## How I build every project
 
@@ -129,6 +129,12 @@ Waiting at two levels: 453,119 national waiting list records and 29,998 outpatie
 <h3><a href="https://github.com/Xharity/Restaurant-Sales-Analysis">Restaurant Menu and Sales</a></h3>
 5,370 orders worth $159,218 from a four cuisine restaurant. Which dishes earn their place on the menu, who the best customers are, and when the restaurant is quiet.<br/><br/>
 <b>Power BI · DAX · SQL · Python</b>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Xharity/World-Economic-Overview"><img src="https://raw.githubusercontent.com/Xharity/World-Economic-Overview/main/images/01_overview.png" alt="World Economic Overview report"></a>
+<h3><a href="https://github.com/Xharity/World-Economic-Overview">World Economic Overview</a></h3>
+World Bank indicators for 211 countries from 1960 to 2018 and UNDP human development data to 2021. Where world output moved, how wide the income and health gaps still are, who is online, how development fell after 2020 and how women fare against men.<br/><br/>
+<b>Power BI · DAX · Power Query · Python</b>
 </td>
 </tr>
 </table>
