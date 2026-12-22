@@ -16,9 +16,9 @@ I work across industries, with deep hands on experience in automotive sales, aft
 
 ## Portfolio at a glance
 
-| 15 projects | 13 industries and functions | Every figure checked |
+| 16 projects | 14 industries and functions | Every figure checked |
 |:---:|:---:|:---:|
-| Retail, automotive, banking, healthcare, HR, food service, sales, gaming, sport, manufacturing, stock markets, climate and global economics | Power Query, star schema models, DAX, SQL and Python | Each headline number is recalculated in Python and matched to SQL before it reaches a report |
+| Retail, automotive, banking, healthcare, HR, food service, sales, gaming, sport, manufacturing, stock markets, climate, global economics and hospitality | Power Query, star schema models, DAX, Excel, SQL and Python | Each headline number is recalculated in Python and matched to SQL before it reaches a report |
 
 ## How I build every project
 
@@ -51,6 +51,14 @@ Every World Cup from 1930 to 2018: 21 tournaments, 900 matches and 2,548 goals, 
 <h3><a href="https://github.com/Xharity/Space-Missions">Space Missions</a></h3>
 4,629 orbital launch attempts by 62 organisations from 1957 to 2022. An animated Power BI report that plays launch history year by year: where the world launches from, how reliable launches have become and what a launch costs.<br/><br/>
 <b>Power BI · DAX · Play Axis · SQL · Python</b>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/Xharity/Hotel-Booking-Demand"><img src="https://raw.githubusercontent.com/Xharity/Hotel-Booking-Demand/main/images/dashboard.png" alt="Hotel Booking Demand Excel dashboard"></a>
+<h3><a href="https://github.com/Xharity/Hotel-Booking-Demand">Hotel Booking Demand</a></h3>
+119,208 bookings at a city hotel in Lisbon and a resort in the Algarve. A one page Excel dashboard on what cancellations cost (€16.7m, €39 of every €100 booked) and where they come from, with hotel and year dropdowns that update every number, chart and written insight.<br/><br/>
+<b>Excel · Formulas · What If · Python</b>
 </td>
 </tr>
 <tr>
