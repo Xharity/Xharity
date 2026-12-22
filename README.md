@@ -16,9 +16,9 @@ I work across industries, with deep hands on experience in automotive sales, aft
 
 ## Portfolio at a glance
 
-| 17 projects | 14 industries and functions | Every figure checked |
+| 18 projects | 15 industries and functions | Every figure checked |
 |:---:|:---:|:---:|
-| Retail, automotive, banking, healthcare, HR, food service, sales, gaming, sport, manufacturing, stock markets, climate, global economics and hospitality | Power Query, star schema models, DAX, Excel, SQL, Python and business analysis | Each headline number is recalculated in Python and matched to SQL before it reaches a report |
+| Retail, automotive, banking, healthcare, HR, food service, sales, gaming, sport, manufacturing, stock markets, climate, global economics, hospitality and ecommerce | Power Query, star schema models, DAX, Excel, SQL, Python and business analysis | Each headline number is recalculated in Python and matched to SQL before it reaches a report |
 
 ## How I build every project
 
@@ -67,6 +67,14 @@ Every World Cup from 1930 to 2018: 21 tournaments, 900 matches and 2,548 goals, 
 <h3><a href="https://github.com/Xharity/Hotel-Cancellation-Business-Case-Study">Hotel Cancellations: Business Analysis Case Study</a></h3>
 Why more than one in three hotel bookings never turned into a stay. A four page case study on the same 119,208 bookings: stakeholders, current and future process maps, a root cause driver tree tested against the data, user stories with MoSCoW priorities, six proposals sized in euros and an eight week pilot with targets.<br/><br/>
 <b>Business Analysis · Process Mapping · Root Cause · Requirements · Python</b>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/Xharity/Olist-Marketplace-SQL-Analysis"><img src="https://raw.githubusercontent.com/Xharity/Olist-Marketplace-SQL-Analysis/main/images/database_diagram.png" alt="Olist marketplace database diagram in SQL Server" width="49%"> <img src="https://raw.githubusercontent.com/Xharity/Olist-Marketplace-SQL-Analysis/main/images/ssms_business_questions.png" alt="Business questions running in SSMS" width="49%"></a>
+<h3><a href="https://github.com/Xharity/Olist-Marketplace-SQL-Analysis">Olist Marketplace: SQL Analysis</a></h3>
+96,478 delivered orders from a Brazilian online marketplace, built and analysed entirely in SQL Server. Nine linked tables, ten data quality checks and 14 business questions: late orders score 2.27 stars against 4.29 on time, most delays happen after the courier collects, only 3% of customers return and one seller in ten brings in two thirds of sales.<br/><br/>
+<b>SQL Server · T-SQL · CTEs · Window Functions · SSMS</b>
 </td>
 </tr>
 <tr>
