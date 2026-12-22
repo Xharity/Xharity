@@ -16,9 +16,9 @@ I work across industries, with deep hands on experience in automotive sales, aft
 
 ## Portfolio at a glance
 
-| 16 projects | 14 industries and functions | Every figure checked |
+| 17 projects | 14 industries and functions | Every figure checked |
 |:---:|:---:|:---:|
-| Retail, automotive, banking, healthcare, HR, food service, sales, gaming, sport, manufacturing, stock markets, climate, global economics and hospitality | Power Query, star schema models, DAX, Excel, SQL and Python | Each headline number is recalculated in Python and matched to SQL before it reaches a report |
+| Retail, automotive, banking, healthcare, HR, food service, sales, gaming, sport, manufacturing, stock markets, climate, global economics and hospitality | Power Query, star schema models, DAX, Excel, SQL, Python and business analysis | Each headline number is recalculated in Python and matched to SQL before it reaches a report |
 
 ## How I build every project
 
@@ -59,6 +59,14 @@ Every World Cup from 1930 to 2018: 21 tournaments, 900 matches and 2,548 goals, 
 <h3><a href="https://github.com/Xharity/Hotel-Booking-Demand">Hotel Booking Demand</a></h3>
 119,208 bookings at a city hotel in Lisbon and a resort in the Algarve. A one page Excel dashboard on what cancellations cost (€16.7m, €39 of every €100 booked) and where they come from, with hotel and year dropdowns that update every number, chart and written insight.<br/><br/>
 <b>Excel · Formulas · What If · Python</b>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/Xharity/Hotel-Cancellation-Business-Case-Study"><img src="https://raw.githubusercontent.com/Xharity/Hotel-Cancellation-Business-Case-Study/main/images/page-1.png" alt="Hotel booking cancellations business analysis case study" width="49%"> <img src="https://raw.githubusercontent.com/Xharity/Hotel-Cancellation-Business-Case-Study/main/images/page-2.png" alt="Current booking process and root causes" width="49%"></a>
+<h3><a href="https://github.com/Xharity/Hotel-Cancellation-Business-Case-Study">Hotel Cancellations: Business Analysis Case Study</a></h3>
+Why more than one in three hotel bookings never turned into a stay. A four page case study on the same 119,208 bookings: stakeholders, current and future process maps, a root cause driver tree tested against the data, user stories with MoSCoW priorities, six proposals sized in euros and an eight week pilot with targets.<br/><br/>
+<b>Business Analysis · Process Mapping · Root Cause · Requirements · Python</b>
 </td>
 </tr>
 <tr>
